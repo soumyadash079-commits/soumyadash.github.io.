@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Soumya Dash | Software Testing Coach</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #0077cc; color: white; padding: 20px; text-align: center; }
+    nav { background: #f4f4f4; padding: 10px; text-align: center; }
+    nav a { margin: 0 15px; text-decoration: none; color: #0077cc; }
+    section { padding: 20px; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Soumya Dash</h1>
+    <p>Learn Software Testing from a Senior Test Engineer</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Soumya Dash, a Senior Test Engineer with experience in Manual & Automation Testing.
+       I help beginners and professionals learn QA skills for real-world projects.</p>
+  </section>
+  <section id="courses">
+    <h2>Courses Offered</h2>
+    <ul>
+      <li>Manual Testing Fundamentals</li>
+      <li>Automation Basics with Selenium</li>
+      <li>API Testing using Postman</li>
+      <li>QA Interview Preparation</li>
+    </ul>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Mobile:</strong> +91 8249757138</p>
+    <p><strong>Email:</strong> <a href="mailto:soumyaranjan82439@gmail.com">soumyaranjan82439@gmail.com</a></p>
+    <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/soumyadash</a></p>
+  </section>
+  <footer>
+    <p>© 2025 Soumya Dash | Software Testing Coach</p>
+  </footer>
+</body>
+</html>
